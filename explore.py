@@ -1,4 +1,6 @@
+### AI Disclosure
 
+#ChatGPT was used as a learning and support tool during this project to help explain Python concepts, troubleshoot errors, and improve code understanding. All code was reviewed, tested, and run by me. I am responsible for the final analysis, findings, and conclusions.
 # ---- 1. Load -----------
 
 import pandas as pd
